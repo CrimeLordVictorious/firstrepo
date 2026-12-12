@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CrimeLordVictorious</title>
+  <meta name="description" content="Personal website of CrimeLordVictorious">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>CrimeLordVictorious</h1>
+    <p class="tagline">Just getting started building things on the internet.</p>
+    <a class="button" href="#projects">See my projects</a>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <!-- EDIT: replace this with a few sentences about you -->
+      <p>
+        I'm learning to code and building my first projects. This site is my
+        starting point, and I'll keep adding to it as I learn.
+      </p>
+    </section>
+
+    <section id="interests">
+      <h2>Things I like</h2>
+      <!-- EDIT: change these to your real interests -->
+      <ul class="chips">
+        <li>Coding</li>
+        <li>Games</li>
+        <li>Music</li>
+        <li>Learning new things</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>This website</h3>
+          <p>My very first project, built and hosted from my first GitHub repo.</p>
+          <a href="https://github.com/CrimeLordVictorious/firstrepo">View the code</a>
+        </article>
+        <article class="card muted">
+          <h3>Next project</h3>
+          <p>Coming soon. Something new is on the way.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Find me</h2>
+      <p><a href="https://github.com/CrimeLordVictorious">github.com/CrimeLordVictorious</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> CrimeLordVictorious</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
