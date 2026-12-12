@@ -170,5 +170,31 @@
       .observe($("#sentinel"));
   }
 
+  /* ---------- Copy buttons (Discord handle) ---------- */
+  $$("[data-copy]").forEach(btn => {
+    btn.addEventListener("click", async () => {
+      const text = btn.dataset.copy;
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      } catch {
+        // fallback for pages without clipboard permission
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { ok = document.execCommand("copy"); } catch {}
+        ta.remove();
+      }
+      const old = btn.textContent;
+      btn.textContent = ok ? "Copied!" : "Copy manually";
+      btn.classList.toggle("done", ok);
+      setTimeout(() => { btn.textContent = old; btn.classList.remove("done"); }, 1600);
+    });
+  });
+
   $("#year").textContent = new Date().getFullYear();
 })();

@@ -204,6 +204,26 @@ h2 { margin: 0 0 14px 6px; font-size: 1.6rem; letter-spacing: -0.022em; font-wei
 
 footer { text-align: center; padding: 28px 16px; color: var(--muted); font-size: 14px; }
 
+/* ===== Contact ===== */
+.contact { display: grid; gap: 14px; }
+.contact .row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.contact .label { width: 72px; color: var(--muted); font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.contact .handle { font-weight: 600; font-size: 1.1rem; overflow-wrap: anywhere; }
+.copy {
+  --r: 999px;
+  border: 0;
+  padding: 6px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  transition: transform .4s var(--spring), background .3s;
+}
+.copy:hover { transform: scale(1.08); }
+.copy:active { transform: scale(.92); transition-duration: .12s; }
+.copy.done { background: var(--accent); color: var(--on-accent); }
+
 /* ===== Buttons ===== */
 .btn {
   display: inline-block;
